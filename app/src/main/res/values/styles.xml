@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base application theme -->
+    <style name="Theme.AstroTarot" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary colors -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primaryDark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        <!-- Secondary colors -->
+        <item name="colorSecondary">@color/textPrimary</item>
+        <item name="colorOnSecondary">@android:color/black</item>
+
+        <!-- Surface & background -->
+        <item name="colorSurface">#1E1E1E</item>
+        <item name="colorOnSurface">@android:color/white</item>
+        <item name="android:windowBackground">#121212</item>
+    </style>
+
+</resources>

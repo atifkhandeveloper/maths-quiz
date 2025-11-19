@@ -1,0 +1,33 @@
+<manifest package="com.yesboss.mathstest" xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+
+  <uses-permission android:name="android.permission.INTERNET" />
+
+  <application
+    android:allowBackup="true"
+    android:label="Math Quiz"
+      android:icon="@drawable/icon"
+      android:roundIcon="@drawable/icon"
+  android:theme="@style/Theme.AstroTarot">
+    <activity android:name="com.yesboss.mathstest.SplashActivity"
+        android:exported="true"
+        android:screenOrientation="portrait">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+
+
+    <activity android:name="com.yesboss.mathstest.ScoreboardActivity"
+        android:screenOrientation="portrait"/>
+    <activity android:name="com.yesboss.mathstest.PrivacyPolicyActivity"
+        android:screenOrientation="portrait"/>
+    <activity android:name="com.yesboss.mathstest.SettingsActivity"
+        android:screenOrientation="portrait"/>
+    <activity android:name="com.yesboss.mathstest.MainActivity" android:screenOrientation="portrait"/>
+    <activity android:name="com.yesboss.mathstest.OnboardingActivity" android:screenOrientation="portrait"/>
+
+  </application>
+</manifest>
